@@ -24,6 +24,9 @@
 !assets/favicon.ico
 !assets/apple-touch-icon.png
 !assets/preview.png
+!assets/img/
+!assets/img/hero.jpg
+!assets/img/hero.webp
 
 # ---- Not part of the website ----
 # README.md, AUDIT.md, yandex*.html, scratch/test files stay local

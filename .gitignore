@@ -8,10 +8,29 @@
 
 # ---- Website files (allow-list) ----
 !CNAME
+!favicon.ico
 !index.html
 !404.html
 !robots.txt
 !sitemap.xml
+!llms.txt
+
+# Pages (clean URLs: /about/ -> about/index.html)
+!about/
+!about/index.html
+!services/
+!services/index.html
+!real-estate/
+!real-estate/index.html
+!contact/
+!contact/index.html
+!privacy/
+!privacy/index.html
+!terms/
+!terms/index.html
+
+!fonts/
+!fonts/*.woff2
 
 !css/
 !css/*.css
@@ -23,10 +42,11 @@
 !assets/favicon.svg
 !assets/favicon.ico
 !assets/apple-touch-icon.png
-!assets/preview.png
+!assets/og-nightdestiny-phuket.jpg
 !assets/img/
-!assets/img/hero.jpg
-!assets/img/hero.webp
+!assets/img/*.jpg
+!assets/img/*.webp
+!assets/logo.png
 
 # ---- Not part of the website ----
 # README.md, AUDIT.md, yandex*.html, scratch/test files stay local

@@ -1,4 +1,17 @@
+# nightdestiny.com — robots.txt
+# All public pages are open to search engines and AI search/answer crawlers.
+# AI model-training crawlers are also allowed (owner decision pending, see docs/seo-audit/geo-strategy.md).
+# To opt out of training only, uncomment the block below; search visibility is not affected.
+#
+# User-agent: GPTBot
+# User-agent: ClaudeBot
+# User-agent: Google-Extended
+# User-agent: Applebot-Extended
+# User-agent: CCBot
+# User-agent: Meta-ExternalAgent
+# Disallow: /
+
 User-agent: *
-Disallow: /cgi-bin/
+Allow: /
 
 Sitemap: https://nightdestiny.com/sitemap.xml

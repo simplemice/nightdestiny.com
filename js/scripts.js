@@ -27,4 +27,21 @@
   } else {
     items.forEach((el) => el.classList.add('is-in'));
   }
+
+  // Zoho SalesIQ chat: loaded after first interaction or when the browser is idle,
+  // so the third-party widget does not compete with the page's first render.
+  let chatLoaded = false;
+  const loadChat = () => {
+    if (chatLoaded) return;
+    chatLoaded = true;
+    window.$zoho = window.$zoho || {};
+    window.$zoho.salesiq = window.$zoho.salesiq || { ready: function () {} };
+    const s = document.createElement('script');
+    s.id = 'zsiqscript';
+    s.src = 'https://salesiq.zohopublic.com/widget?wc=siq789fbb681f7e363ccc62b2645d135dfdaf349e73cb0e15866964644100fa6c28';
+    s.defer = true;
+    document.body.appendChild(s);
+  };
+  ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach((ev) => addEventListener(ev, loadChat, { once: true, passive: true }));
+  addEventListener('load', () => setTimeout(loadChat, 6000));
 })();

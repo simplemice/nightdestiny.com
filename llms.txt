@@ -1,0 +1,23 @@
+# Nightdestiny
+
+> Nightdestiny (nightdestiny.com) is a company in Phuket, Thailand, with an office in Patong. It provides property sales and rentals, self-drive car rental, private yacht and boat charters, tours and excursions, currency exchange and visa support. Enquiries are answered personally on WhatsApp in English or Russian. Office open daily 09:00–22:00.
+
+Contact: WhatsApp / phone +66 94 265 4121, Telegram @simplemice, email info@nightdestiny.com (property: sales@nightdestiny.com). Office: Patong, Phuket, Thailand.
+
+## Main pages
+
+- [Home](https://nightdestiny.com/): company overview, services, areas served, FAQ
+- [Services](https://nightdestiny.com/services/): all six services with what each includes
+- [Real estate](https://nightdestiny.com/real-estate/): how Nightdestiny helps buyers, investors and tenants; links to the property platform
+- [About](https://nightdestiny.com/about/): who Nightdestiny is, how it works, company details
+- [Contact](https://nightdestiny.com/contact/): WhatsApp, phone, Telegram, email, office location and hours
+
+## Nightdestiny websites
+
+- [Estate Nightdestiny](https://estate.nightdestiny.com/): Nightdestiny's real estate platform for Phuket: property for sale, new development projects, rentals, area guides and buyer guides (English and Russian). Has its own llms.txt.
+- [Nightdestiny Car Rental](https://rent.nightdestiny.com/): Nightdestiny's car rental website: fleet, seasonal rates, deposits, rental terms and online booking requests (English and Russian).
+
+## Notes
+
+- Prices for property, cars, charters and tours are confirmed individually for each request; this site does not publish fixed prices.
+- Official profiles: Instagram https://www.instagram.com/simplemice_ , YouTube https://www.youtube.com/@simplemice , X https://x.com/4921780a5b7649 , Telegram https://t.me/simplemice

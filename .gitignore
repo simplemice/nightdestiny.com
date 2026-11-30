@@ -29,6 +29,22 @@
 !terms/
 !terms/index.html
 
+# Russian (/ru/...)
+!ru/
+!ru/index.html
+!ru/about/
+!ru/about/index.html
+!ru/services/
+!ru/services/index.html
+!ru/real-estate/
+!ru/real-estate/index.html
+!ru/contact/
+!ru/contact/index.html
+!ru/privacy/
+!ru/privacy/index.html
+!ru/terms/
+!ru/terms/index.html
+
 !fonts/
 !fonts/*.woff2
 
@@ -48,5 +64,28 @@
 !assets/img/*.webp
 !assets/logo.png
 
-# ---- Not part of the website ----
-# README.md, AUDIT.md, yandex*.html, scratch/test files stay local
+# ---- Not part of the website: never publish ----
+# Listed explicitly (after the allow-list, so they win) to keep them out even
+# if a broad rule above is added later. README.md is already tracked in git;
+# .gitignore does not untrack it (see docs/seo-audit/final-report.md).
+docs/
+tools/
+AUDIT.md
+*.md
+!README.md
+yandex_*.html
+node_modules/
+package.json
+package-lock.json
+*.py
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+.claude/

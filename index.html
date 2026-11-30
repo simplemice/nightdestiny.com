@@ -8,9 +8,13 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0b0c0f">
   <link rel="canonical" href="https://nightdestiny.com/">
+  <link rel="alternate" hreflang="en" href="https://nightdestiny.com/">
+  <link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/">
 
   <meta property="og:site_name" content="Nightdestiny">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nightdestiny.com/">
   <meta property="og:title" content="Nightdestiny: property, cars, yachts and tours in Phuket">
@@ -55,7 +59,7 @@
     "height": 512
    },
    "image": "https://nightdestiny.com/assets/og-nightdestiny-phuket.jpg",
-   "description": "Nightdestiny is a Phuket-based company with an office in Patong. It helps visitors and residents buy or rent property, rent a car, charter a yacht, book excursions and exchange currency.",
+   "description": "Nightdestiny is a Phuket-based company with an office in Patong. It helps visitors and residents buy or rent property, rent a car, charter a yacht, book excursions, exchange currency, and arrange a Non-B business visa or company registration in Thailand.",
    "telephone": "+66942654121",
    "email": "info@nightdestiny.com",
    "address": {
@@ -138,7 +142,10 @@
    "url": "https://nightdestiny.com/",
    "name": "Nightdestiny",
    "alternateName": "nightdestiny.com",
-   "inLanguage": "en",
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
    "publisher": {
     "@id": "https://nightdestiny.com/#organization"
    }
@@ -156,18 +163,22 @@
    "about": {
     "@id": "https://nightdestiny.com/#organization"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-01",
+   "workTranslation": {
+    "@id": "https://nightdestiny.com/ru/#webpage"
+   }
   },
   {
    "@type": "FAQPage",
    "@id": "https://nightdestiny.com/#faq",
+   "inLanguage": "en",
    "mainEntity": [
     {
      "@type": "Question",
      "name": "What is Nightdestiny?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Nightdestiny is a Phuket-based company with an office in Patong. We help visitors and residents buy or rent property, rent a car, charter a yacht or boat, book tours and excursions, exchange currency and get visa support. Property listings are on Estate Nightdestiny and the car fleet is on Nightdestiny Car Rental."
+      "text": "Nightdestiny is a Phuket-based company with an office in Patong. We help visitors and residents buy or rent property, rent a car, charter a yacht or boat, book tours and excursions, exchange currency, and arrange a Non-B business visa or open a company in Thailand. Property listings are on Estate Nightdestiny and the car fleet is on Nightdestiny Car Rental."
      }
     },
     {
@@ -196,6 +207,14 @@
     },
     {
      "@type": "Question",
+     "name": "Can you help with a work visa or opening a company in Thailand?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We arrange the Non-Immigrant B (Non-B) business visa for people who want to work in Thailand and help open a company. Requirements depend on your nationality, current visa and plans, so message us on WhatsApp with your situation and we will explain the steps and documents."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Which parts of Phuket do you cover?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -214,7 +233,6 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/" aria-label="Nightdestiny, home">Night<span>destiny</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="/services/">Services</a>
         <a href="/real-estate/">Real estate</a>
@@ -222,6 +240,8 @@
         <a href="/contact/">Contact</a>
         <a class="btn" href="https://wa.me/66942654121">WhatsApp</a>
       </nav>
+      <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr">English</span></a><span class="lang-sep" aria-hidden="true">|</span><a href="/ru/" hreflang="ru" lang="ru"><span aria-hidden="true">RU</span><span class="sr">Русский</span></a></div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close">Menu</button>
     </div>
   </header>
 
@@ -231,6 +251,7 @@
         <p class="eyebrow">Nightdestiny &middot; Phuket, Thailand</p>
         <h1>Property, cars and island trips in Phuket, <em>from one local team.</em></h1>
         <p class="lead">Nightdestiny is a Phuket company with an office in Patong. We help you buy or rent a home, hire a car, charter a yacht, book excursions and exchange currency, and we answer personally on WhatsApp in English or Russian.</p>
+        <p class="hero-note"><strong>Moving to Thailand to work?</strong> We arrange the Non-B business visa and help you open a company. <a href="#business-visa">How it works &rarr;</a></p>
         <div class="actions">
           <a class="btn" href="https://wa.me/66942654121">Message us on WhatsApp</a>
           <a class="btn btn--ghost" href="/services/">Our services</a>
@@ -304,11 +325,11 @@
           </li>
           <li class="service">
             <span class="num">06</span>
-            <h3><a href="/services/#visa-support">Visa support</a></h3>
-            <p>Help with visa questions during your stay in Thailand.</p>
+            <h3><a href="/services/#visa-support">Business visa & company setup</a></h3>
+            <p>Non-B business visa for working in Thailand, and help opening a company.</p>
             <div class="links">
               <a class="go" href="/services/#visa-support">Details &rarr;</a>
-              <a class="wa" href="https://wa.me/66942654121?text=Hi%21%20I%20have%20a%20question%20about%20visa%20support%20in%20Thailand.">WhatsApp</a>
+              <a class="wa" href="https://wa.me/66942654121?text=Hi%21%20I%27m%20interested%20in%20a%20Non-B%20business%20visa%20%2F%20opening%20a%20company%20in%20Thailand.">WhatsApp</a>
             </div>
           </li>
         </ul>
@@ -332,6 +353,28 @@
           <li><a href="https://estate.nightdestiny.com/rent/">Long- and short-term rentals</a></li>
           <li><a href="https://estate.nightdestiny.com/locations/">Phuket area guides</a></li>
           <li><a href="https://estate.nightdestiny.com/guides/">Buyer guides</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section feature" id="business-visa" aria-labelledby="visa-h">
+      <div class="wrap feature-grid reveal">
+        <div>
+          <p class="eyebrow">Work &amp; business in Thailand</p>
+          <h2 id="visa-h">Non-B business visa and company setup.</h2>
+          <p>Want to live in Phuket and work or run a business legally? We arrange the <strong>Non-Immigrant B (Non-B) business visa</strong> and help you <strong>open a company in Thailand</strong>, from the first consultation to the documents.</p>
+          <p>Every case depends on your nationality, current visa and plans, and Thai rules change, so we check your situation individually and tell you exactly what is needed before you start.</p>
+          <div class="actions">
+            <a class="btn" href="https://wa.me/66942654121?text=Hi%21%20I%27m%20interested%20in%20a%20Non-B%20business%20visa%20%2F%20opening%20a%20company%20in%20Thailand.">Ask about a business visa</a>
+            <a class="btn btn--ghost" href="/services/#visa-support">Service details</a>
+          </div>
+        </div>
+        <ul class="ticks">
+          <li>Non-B business visa for working in Thailand</li>
+          <li>Help opening a company in Thailand</li>
+          <li>Step-by-step plan and document list for your case</li>
+          <li>Personal consultation in English or Russian</li>
+          <li>Property and car rental for your move, from the same team</li>
         </ul>
       </div>
     </section>
@@ -372,7 +415,7 @@
         <div class="faq">
           <details>
             <summary>What is Nightdestiny?</summary>
-            <div><p>Nightdestiny is a Phuket-based company with an office in Patong. We help visitors and residents buy or rent property, rent a car, charter a yacht or boat, book tours and excursions, exchange currency and get visa support. Property listings are on <a href="https://estate.nightdestiny.com/">Estate Nightdestiny</a> and the car fleet is on <a href="https://rent.nightdestiny.com/">Nightdestiny Car Rental</a>.</p></div>
+            <div><p>Nightdestiny is a Phuket-based company with an office in Patong. We help visitors and residents buy or rent property, rent a car, charter a yacht or boat, book tours and excursions, exchange currency, and arrange a Non-B business visa or open a company in Thailand. Property listings are on <a href="https://estate.nightdestiny.com/">Estate Nightdestiny</a> and the car fleet is on <a href="https://rent.nightdestiny.com/">Nightdestiny Car Rental</a>.</p></div>
           </details>
           <details>
             <summary>Where is the Nightdestiny office and when is it open?</summary>
@@ -385,6 +428,10 @@
           <details>
             <summary>Which languages do you speak?</summary>
             <div><p>We answer in English and Russian.</p></div>
+          </details>
+          <details>
+            <summary>Can you help with a work visa or opening a company in Thailand?</summary>
+            <div><p>Yes. We arrange the Non-Immigrant B (Non-B) business visa for people who want to work in Thailand and help open a company. Requirements depend on your nationality, current visa and plans, so <a href="https://wa.me/66942654121?text=Hi%21%20I%20am%20interested%20in%20a%20Non-B%20business%20visa%20%2F%20opening%20a%20company%20in%20Thailand.">message us on WhatsApp</a> with your situation and we will explain the steps and documents.</p></div>
           </details>
           <details>
             <summary>Which parts of Phuket do you cover?</summary>

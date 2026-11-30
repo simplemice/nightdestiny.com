@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page not found | Nightdestiny</title>
+  <title>Page not found / Страница не найдена | Nightdestiny</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0b0c0f">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -14,7 +14,6 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/" aria-label="Nightdestiny, home">Night<span>destiny</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="/services/">Services</a>
         <a href="/real-estate/">Real estate</a>
@@ -22,6 +21,8 @@
         <a href="/contact/">Contact</a>
         <a class="btn" href="https://wa.me/66942654121">WhatsApp</a>
       </nav>
+      <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr">English</span></a><span class="lang-sep" aria-hidden="true">|</span><a href="/ru/" hreflang="ru" lang="ru"><span aria-hidden="true">RU</span><span class="sr">Русский</span></a></div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close">Menu</button>
     </div>
   </header>
   <main id="main">
@@ -34,6 +35,15 @@
           <a class="btn" href="/">Go to the homepage</a>
           <a class="btn btn--ghost" href="/services/">Our services</a>
           <a class="btn btn--ghost" href="/contact/">Contact us</a>
+        </div>
+        <div class="alt-lang" lang="ru">
+          <p class="h-like">Страница не найдена</p>
+          <p class="lead">Такой страницы нет или она перемещена.</p>
+          <div class="actions">
+            <a class="btn btn--ghost" href="/ru/">На главную</a>
+            <a class="btn btn--ghost" href="/ru/services/">Наши услуги</a>
+            <a class="btn btn--ghost" href="/ru/contact/">Контакты</a>
+          </div>
         </div>
       </div>
     </section>

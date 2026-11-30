@@ -11,7 +11,9 @@
 # User-agent: Meta-ExternalAgent
 # Disallow: /
 
+# Search engines and AI search/answer crawlers: full access, both languages (/ and /ru/).
 User-agent: *
 Allow: /
+Disallow: /README.md
 
 Sitemap: https://nightdestiny.com/sitemap.xml

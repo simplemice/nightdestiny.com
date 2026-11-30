@@ -1,21 +1,31 @@
 # Nightdestiny
 
-> Nightdestiny (nightdestiny.com) is a company in Phuket, Thailand, with an office in Patong. It provides property sales and rentals, self-drive car rental, private yacht and boat charters, tours and excursions, currency exchange and visa support. Enquiries are answered personally on WhatsApp in English or Russian. Office open daily 09:00–22:00.
+> Nightdestiny (nightdestiny.com) is a company in Phuket, Thailand, with an office in Patong. It provides property sales and rentals, self-drive car rental, private yacht and boat charters, tours and excursions, currency exchange, Non-Immigrant B (Non-B) business visas for working in Thailand and help opening a company in Thailand. Enquiries are answered personally on WhatsApp in English or Russian. Office open daily 09:00–22:00.
 
 Contact: WhatsApp / phone +66 94 265 4121, Telegram @simplemice, email info@nightdestiny.com (property: sales@nightdestiny.com). Office: Patong, Phuket, Thailand.
 
 ## Main pages
 
 - [Home](https://nightdestiny.com/): company overview, services, areas served, FAQ
-- [Services](https://nightdestiny.com/services/): all six services with what each includes
+- [Services](https://nightdestiny.com/services/): all six services with what each includes, including the Non-B business visa and company setup
 - [Real estate](https://nightdestiny.com/real-estate/): how Nightdestiny helps buyers, investors and tenants; links to the property platform
 - [About](https://nightdestiny.com/about/): who Nightdestiny is, how it works, company details
 - [Contact](https://nightdestiny.com/contact/): WhatsApp, phone, Telegram, email, office location and hours
 
+## Russian version (Русская версия)
+
+Every page is also available in Russian under /ru/ with the same content:
+
+- [Главная](https://nightdestiny.com/ru/): о компании, услуги, районы, вопросы и ответы
+- [Услуги](https://nightdestiny.com/ru/services/): недвижимость, аренда авто, яхт и лодок, экскурсии, обмен валюты, бизнес-виза Non-B и открытие компании
+- [Недвижимость](https://nightdestiny.com/ru/real-estate/): покупка, инвестиции и аренда; ссылки на русскую версию Estate Nightdestiny
+- [О компании](https://nightdestiny.com/ru/about/)
+- [Контакты](https://nightdestiny.com/ru/contact/)
+
 ## Nightdestiny websites
 
-- [Estate Nightdestiny](https://estate.nightdestiny.com/): Nightdestiny's real estate platform for Phuket: property for sale, new development projects, rentals, area guides and buyer guides (English and Russian). Has its own llms.txt.
-- [Nightdestiny Car Rental](https://rent.nightdestiny.com/): Nightdestiny's car rental website: fleet, seasonal rates, deposits, rental terms and online booking requests (English and Russian).
+- [Estate Nightdestiny](https://estate.nightdestiny.com/): Nightdestiny's real estate platform for Phuket: property for sale, new development projects, rentals, area guides and buyer guides (English and Russian; Russian at https://estate.nightdestiny.com/ru/). Has its own llms.txt.
+- [Nightdestiny Car Rental](https://rent.nightdestiny.com/): Nightdestiny's car rental website: fleet, seasonal rates, deposits, rental terms and online booking requests (English and Russian; Russian at https://rent.nightdestiny.com/ru/).
 
 ## Notes
 

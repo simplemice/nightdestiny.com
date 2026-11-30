@@ -11,7 +11,7 @@
     const setOpen = (open) => {
       nav.classList.toggle('is-open', open);
       btn.setAttribute('aria-expanded', String(open));
-      btn.textContent = open ? 'Close' : 'Menu';
+      btn.textContent = open ? (btn.dataset.close || 'Close') : (btn.dataset.open || 'Menu');
     };
     btn.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
     nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });

@@ -251,7 +251,31 @@
         <p class="eyebrow">Nightdestiny &middot; Phuket, Thailand</p>
         <h1>Property, cars and island trips in Phuket, <em>from one local team.</em></h1>
         <p class="lead">Nightdestiny is a Phuket company with an office in Patong. We help you buy or rent a home, hire a car, charter a yacht, book excursions and exchange cryptocurrency, and we answer personally on WhatsApp in English or Russian.</p>
-        <p class="hero-note"><strong>Moving to Thailand to work?</strong> We arrange the Non-B business visa and help you open a company. <a href="/services/visa-support/">How it works &rarr;</a></p>
+        <p class="hero-note" data-promo-default="visa-support"><strong>Moving to Thailand to work?</strong> We arrange the Non-B business visa and help you open a company. <a href="/services/visa-support/">How it works &rarr;</a></p>
+        <template data-promo="real-estate"><strong>Property in Phuket?</strong> Explore condos, villas and new developments for sale and rent. <a href="/real-estate/">Explore properties &rarr;</a></template>
+        <template data-promo="car-rental"><strong>Need a car in Phuket?</strong> Find a suitable rental car for your stay. <a href="https://rent.nightdestiny.com/">Explore car rental &rarr;</a></template>
+        <template data-promo="yacht-charter"><strong>Phuket by private yacht?</strong> Private charters and island trips for your group. <a href="/services/yacht-charter/">Explore yachts &rarr;</a></template>
+        <template data-promo="tours"><strong>Looking for things to do?</strong> Discover excursions and island trips in Phuket. <a href="/services/tours/">Explore excursions &rarr;</a></template>
+        <template data-promo="crypto-exchange"><strong>Exchanging crypto?</strong> Ask our team about USDT, Bitcoin and Ethereum exchange. <a href="/services/crypto-exchange/">Learn more &rarr;</a></template>
+        <template data-promo="visa-support"><strong>Moving to Thailand to work?</strong> We arrange the Non-B business visa and help you open a company. <a href="/services/visa-support/">How it works &rarr;</a></template>
+        <script>
+    (function () {
+      var note = document.querySelector('.hero-note');
+      var pool = document.querySelectorAll('template[data-promo]');
+      if (!note || !pool.length || !pool[0].content) return;
+      var pick = pool[Math.floor(Math.random() * pool.length)];
+      if (pick.getAttribute('data-promo') === note.getAttribute('data-promo-default')) return;
+      var sizer = document.createElement('span');
+      var shown = document.createElement('span');
+      while (note.firstChild) sizer.appendChild(note.firstChild);
+      shown.appendChild(document.importNode(pick.content, true));
+      sizer.style.visibility = 'hidden';
+      sizer.style.gridArea = shown.style.gridArea = '1 / 1';
+      note.style.display = 'grid';
+      note.appendChild(sizer);
+      note.appendChild(shown);
+    })();
+        </script>
         <div class="actions">
           <a class="btn" href="https://wa.me/66942654121">Message us on WhatsApp</a>
           <a class="btn btn--ghost" href="/services/">Our services</a>
@@ -336,50 +360,6 @@
       </div>
     </section>
 
-    <section class="section feature" id="real-estate" aria-labelledby="estate-h" data-feature-slot>
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Real estate</p>
-          <h2 id="estate-h">Buying or renting property in Phuket?</h2>
-          <p>Our property platform, <strong>Estate Nightdestiny</strong>, lists condos, villas and new development projects for sale, plus rentals, guides to Phuket's areas and practical buyer guides. Every enquiry is answered personally.</p>
-          <div class="actions">
-            <a class="btn" href="https://estate.nightdestiny.com/">Browse property on Estate Nightdestiny</a>
-            <a class="btn btn--ghost" href="/real-estate/">How we help buyers</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li><a href="https://estate.nightdestiny.com/sale/">Property for sale in Phuket</a></li>
-          <li><a href="https://estate.nightdestiny.com/projects/">New development projects</a></li>
-          <li><a href="https://estate.nightdestiny.com/rent/">Long- and short-term rentals</a></li>
-          <li><a href="https://estate.nightdestiny.com/locations/">Phuket area guides</a></li>
-          <li><a href="https://estate.nightdestiny.com/guides/">Buyer guides</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section feature" id="business-visa" aria-labelledby="visa-h" data-feature-slot>
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Work &amp; business in Thailand</p>
-          <h2 id="visa-h">Non-B business visa and company setup.</h2>
-          <p>Want to live in Phuket and work or run a business legally? We arrange the <strong>Non-Immigrant B (Non-B) business visa</strong> and help you <strong>open a company in Thailand</strong>, from the first consultation to the documents.</p>
-          <p>Every case depends on your nationality, current visa and plans, and Thai rules change, so we check your situation individually and tell you exactly what is needed before you start.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=Hi%21%20I%27m%20interested%20in%20a%20Non-B%20business%20visa%20%2F%20opening%20a%20company%20in%20Thailand.">Ask about a business visa</a>
-            <a class="btn btn--ghost" href="/services/visa-support/">Service details</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Non-B business visa for working in Thailand</li>
-          <li>Help opening a company in Thailand</li>
-          <li>Step-by-step plan and document list for your case</li>
-          <li>Personal consultation in English or Russian</li>
-          <li>Property and car rental for your move, from the same team</li>
-        </ul>
-      </div>
-    </section>
-
-    <template data-feature="real-estate">
     <section class="section feature" id="real-estate" aria-labelledby="estate-h">
       <div class="wrap feature-grid reveal">
         <div>
@@ -400,101 +380,7 @@
         </ul>
       </div>
     </section>
-    </template>
 
-    <template data-feature="car-rental">
-    <section class="section feature" id="car-rental" aria-labelledby="car-rental-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Car rental</p>
-          <h2 id="car-rental-h">Renting a car in Phuket?</h2>
-          <p>Self-drive car hire for days, weeks or months. We deliver and collect the car at Phuket Airport or in the area of the island you choose, and sign the contract on the spot.</p>
-          <p>The full fleet, seasonal daily rates, deposits and rental terms are on <strong>Nightdestiny Car Rental</strong>, where you can send a request without prepayment.</p>
-          <div class="actions">
-            <a class="btn" href="https://rent.nightdestiny.com/cars/">Browse cars and rates</a>
-            <a class="btn btn--ghost" href="https://wa.me/66942654121?text=Hi%21%20I%27d%20like%20to%20rent%20a%20car%20in%20Phuket.">Ask on WhatsApp</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li><a href="https://rent.nightdestiny.com/cars/">Available cars and seasonal rates</a></li>
-          <li><a href="https://rent.nightdestiny.com/rental-conditions/">Rental conditions and deposits</a></li>
-          <li><a href="https://rent.nightdestiny.com/booking/">Online booking request</a></li>
-          <li><a href="https://rent.nightdestiny.com/locations/">Delivery to Phuket Airport and across the island</a></li>
-          <li><a href="https://rent.nightdestiny.com/guides/">Rental guides</a></li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="yacht-charter">
-    <section class="section feature" id="yacht-charter" aria-labelledby="yacht-charter-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Yacht &amp; boat charter</p>
-          <h2 id="yacht-charter-h">A private day on the water around Phuket.</h2>
-          <p>Private yacht and boat charters around the islands off Phuket. Tell us your dates, group size and what kind of day you want, and we come back with suitable options and prices.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=Hi%21%20I%27d%20like%20to%20charter%20a%20yacht%20or%20boat%20in%20Phuket.">Ask about a charter</a>
-            <a class="btn btn--ghost" href="/services/yacht-charter/">Service details</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Private charters for your group only</li>
-          <li>Island trips around Phuket</li>
-          <li>Options and prices confirmed for your dates</li>
-          <li>Enquiries answered in English or Russian</li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="tours">
-    <section class="section feature" id="tours" aria-labelledby="tours-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Tours &amp; excursions</p>
-          <h2 id="tours-h">Excursions and island trips from Phuket.</h2>
-          <p>Excursions and island trips around Phuket with local guides, from sightseeing on the island to days out at sea. Send us your dates and interests and we suggest trips that fit.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=Hi%21%20I%27m%20interested%20in%20a%20tour%20or%20excursion%20in%20Phuket.">Ask about a tour</a>
-            <a class="btn btn--ghost" href="/services/tours/">Service details</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Island trips and sightseeing</li>
-          <li>Local guides</li>
-          <li>Suggestions to fit your dates and interests</li>
-          <li>Booked through one contact</li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="crypto-exchange">
-    <section class="section feature" id="crypto-exchange" aria-labelledby="crypto-exchange-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Crypto exchange</p>
-          <h2 id="crypto-exchange-h">Cryptocurrency exchange in Phuket.</h2>
-          <p>We offer cryptocurrency exchange, including <strong>USDT</strong>, <strong>Bitcoin (BTC)</strong> and <strong>Ethereum (ETH)</strong>.</p>
-          <p>Message us with the asset and amount, and we confirm the current rate, availability and terms.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=Hi%21%20I%27d%20like%20to%20exchange%20cryptocurrency.%20Asset%20and%20amount%3A%20">Ask about crypto exchange</a>
-            <a class="btn btn--ghost" href="/services/crypto-exchange/">Service details</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>USDT exchange</li>
-          <li>Bitcoin (BTC) exchange</li>
-          <li>Ethereum (ETH) exchange</li>
-          <li>Rate and terms confirmed for your request</li>
-          <li>Enquiries answered in English or Russian</li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="visa-support">
     <section class="section feature" id="business-visa" aria-labelledby="visa-h">
       <div class="wrap feature-grid reveal">
         <div>
@@ -516,22 +402,6 @@
         </ul>
       </div>
     </section>
-    </template>
-
-    <script>
-    (function () {
-      var pool = Array.prototype.slice.call(document.querySelectorAll('template[data-feature]'));
-      var slots = document.querySelectorAll('[data-feature-slot]');
-      if (pool.length < 2 || slots.length !== 2 || !pool[0].content) return;
-      for (var i = 0; i < 2; i++) {
-        var j = i + Math.floor(Math.random() * (pool.length - i));
-        var picked = pool[j];
-        pool[j] = pool[i];
-        pool[i] = picked;
-        slots[i].parentNode.replaceChild(document.importNode(picked.content.querySelector('section'), true), slots[i]);
-      }
-    })();
-    </script>
 
     <section class="section" id="process" aria-labelledby="process-h">
       <div class="wrap">

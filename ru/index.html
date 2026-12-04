@@ -253,7 +253,31 @@
         <p class="eyebrow">Nightdestiny &middot; Пхукет, Таиланд</p>
         <h1>Недвижимость, автомобили и поездки по островам Пхукета — <em>одна местная команда.</em></h1>
         <p class="lead">Nightdestiny — компания на Пхукете с офисом в Патонге. Поможем купить или снять жильё, арендовать автомобиль или яхту, выбрать экскурсию и обменять криптовалюту. Отвечаем лично в WhatsApp на русском или английском.</p>
-        <p class="hero-note"><strong>Переезжаете в Таиланд работать?</strong> Оформим бизнес-визу Non-B и поможем открыть компанию. <a href="/ru/services/visa-support/">Подробнее &rarr;</a></p>
+        <p class="hero-note" data-promo-default="visa-support"><strong>Переезжаете в Таиланд работать?</strong> Оформим бизнес-визу Non-B и поможем открыть компанию. <a href="/ru/services/visa-support/">Подробнее &rarr;</a></p>
+        <template data-promo="real-estate"><strong>Недвижимость на Пхукете?</strong> Кондо, виллы и новые проекты: продажа и аренда. <a href="/ru/real-estate/">Смотреть объекты &rarr;</a></template>
+        <template data-promo="car-rental"><strong>Нужен автомобиль?</strong> Подберите машину в аренду на время поездки. <a href="https://rent.nightdestiny.com/ru/">Аренда авто &rarr;</a></template>
+        <template data-promo="yacht-charter"><strong>Пхукет с борта яхты?</strong> Яхта или лодка для вашей компании. <a href="/ru/services/yacht-charter/">Об аренде яхт &rarr;</a></template>
+        <template data-promo="tours"><strong>Чем заняться на Пхукете?</strong> Экскурсии и поездки на острова с гидами. <a href="/ru/services/tours/">Экскурсии &rarr;</a></template>
+        <template data-promo="crypto-exchange"><strong>Нужен обмен криптовалют?</strong> Спросите об обмене USDT, Bitcoin и Ethereum. <a href="/ru/services/crypto-exchange/">Подробнее &rarr;</a></template>
+        <template data-promo="visa-support"><strong>Переезжаете в Таиланд работать?</strong> Оформим бизнес-визу Non-B и поможем открыть компанию. <a href="/ru/services/visa-support/">Подробнее &rarr;</a></template>
+        <script>
+    (function () {
+      var note = document.querySelector('.hero-note');
+      var pool = document.querySelectorAll('template[data-promo]');
+      if (!note || !pool.length || !pool[0].content) return;
+      var pick = pool[Math.floor(Math.random() * pool.length)];
+      if (pick.getAttribute('data-promo') === note.getAttribute('data-promo-default')) return;
+      var sizer = document.createElement('span');
+      var shown = document.createElement('span');
+      while (note.firstChild) sizer.appendChild(note.firstChild);
+      shown.appendChild(document.importNode(pick.content, true));
+      sizer.style.visibility = 'hidden';
+      sizer.style.gridArea = shown.style.gridArea = '1 / 1';
+      note.style.display = 'grid';
+      note.appendChild(sizer);
+      note.appendChild(shown);
+    })();
+        </script>
         <div class="actions">
           <a class="btn" href="https://wa.me/66942654121">Написать в WhatsApp</a>
           <a class="btn btn--ghost" href="/ru/services/">Наши услуги</a>
@@ -338,50 +362,6 @@
       </div>
     </section>
 
-    <section class="section feature" id="real-estate" aria-labelledby="estate-h" data-feature-slot>
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Недвижимость</p>
-          <h2 id="estate-h">Покупаете или снимаете жильё на Пхукете?</h2>
-          <p>На нашей платформе <strong>Estate Nightdestiny</strong> — кондо, виллы и новые проекты на продажу, аренда, обзоры районов Пхукета и практические гиды для покупателей. На каждый запрос отвечаем лично.</p>
-          <div class="actions">
-            <a class="btn" href="https://estate.nightdestiny.com/ru/">Смотреть объекты на Estate Nightdestiny</a>
-            <a class="btn btn--ghost" href="/ru/real-estate/">Как мы помогаем покупателям</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li><a href="https://estate.nightdestiny.com/ru/sale/">Недвижимость на продажу на Пхукете</a></li>
-          <li><a href="https://estate.nightdestiny.com/ru/projects/">Новые проекты застройщиков</a></li>
-          <li><a href="https://estate.nightdestiny.com/ru/rent/">Долгосрочная и краткосрочная аренда</a></li>
-          <li><a href="https://estate.nightdestiny.com/ru/locations/">Обзоры районов Пхукета</a></li>
-          <li><a href="https://estate.nightdestiny.com/ru/guides/">Гиды для покупателей</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section feature" id="business-visa" aria-labelledby="visa-h" data-feature-slot>
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Работа и бизнес в Таиланде</p>
-          <h2 id="visa-h">Бизнес-виза Non-B и открытие компании.</h2>
-          <p>Хотите жить на Пхукете и легально работать или вести бизнес? Оформим <strong>бизнес-визу Non-Immigrant B (Non-B)</strong> и поможем <strong>открыть компанию в Таиланде</strong> — от первой консультации до документов.</p>
-          <p>Каждый случай зависит от гражданства, текущей визы и планов, а правила в Таиланде меняются, поэтому мы разбираем вашу ситуацию индивидуально и заранее говорим, что именно понадобится.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B2%D0%B8%D0%B7%D0%B0%20Non-B%20%2F%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8%20%D0%B2%20%D0%A2%D0%B0%D0%B8%D0%BB%D0%B0%D0%BD%D0%B4%D0%B5.">Спросить о бизнес-визе</a>
-            <a class="btn btn--ghost" href="/ru/services/visa-support/">Подробнее об услуге</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Бизнес-виза Non-B для работы в Таиланде</li>
-          <li>Помощь с открытием компании в Таиланде</li>
-          <li>Пошаговый план и список документов под ваш случай</li>
-          <li>Личная консультация на русском или английском</li>
-          <li>Жильё и автомобиль для переезда — от той же команды</li>
-        </ul>
-      </div>
-    </section>
-
-    <template data-feature="real-estate">
     <section class="section feature" id="real-estate" aria-labelledby="estate-h">
       <div class="wrap feature-grid reveal">
         <div>
@@ -402,101 +382,7 @@
         </ul>
       </div>
     </section>
-    </template>
 
-    <template data-feature="car-rental">
-    <section class="section feature" id="car-rental" aria-labelledby="car-rental-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Аренда автомобилей</p>
-          <h2 id="car-rental-h">Нужен автомобиль на Пхукете?</h2>
-          <p>Аренда автомобилей без водителя на дни, недели или месяцы. Подаём и забираем машину в аэропорту Пхукета или в выбранном вами районе острова, договор подписываем на месте.</p>
-          <p>Весь автопарк, посуточные цены по сезонам, депозиты и условия аренды — на сайте <strong>Nightdestiny Car Rental</strong>, где можно оставить заявку без предоплаты.</p>
-          <div class="actions">
-            <a class="btn" href="https://rent.nightdestiny.com/ru/cars/">Автомобили и цены</a>
-            <a class="btn btn--ghost" href="https://wa.me/66942654121?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%20%D0%BD%D0%B0%20%D0%9F%D1%85%D1%83%D0%BA%D0%B5%D1%82%D0%B5.">Спросить в WhatsApp</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li><a href="https://rent.nightdestiny.com/ru/cars/">Автомобили в наличии и цены по сезонам</a></li>
-          <li><a href="https://rent.nightdestiny.com/ru/rental-conditions/">Условия аренды и депозиты</a></li>
-          <li><a href="https://rent.nightdestiny.com/ru/booking/">Онлайн-заявка на бронирование</a></li>
-          <li><a href="https://rent.nightdestiny.com/ru/locations/">Подача в аэропорт Пхукета и по всему острову</a></li>
-          <li><a href="https://rent.nightdestiny.com/ru/guides/">Гиды по аренде</a></li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="yacht-charter">
-    <section class="section feature" id="yacht-charter" aria-labelledby="yacht-charter-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Яхты и лодки</p>
-          <h2 id="yacht-charter-h">Свой день на воде у берегов Пхукета.</h2>
-          <p>Индивидуальная аренда яхт и лодок для прогулок к островам вокруг Пхукета. Напишите даты, количество гостей и как хотите провести день — подберём варианты с ценами.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%8F%D1%85%D1%82%D1%83%20%D0%B8%D0%BB%D0%B8%20%D0%BB%D0%BE%D0%B4%D0%BA%D1%83%20%D0%BD%D0%B0%20%D0%9F%D1%85%D1%83%D0%BA%D0%B5%D1%82%D0%B5.">Спросить об аренде яхты</a>
-            <a class="btn btn--ghost" href="/ru/services/yacht-charter/">Подробнее об услуге</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Яхта или лодка только для вашей компании</li>
-          <li>Поездки на острова вокруг Пхукета</li>
-          <li>Варианты и цены на ваши даты</li>
-          <li>Отвечаем на русском или английском</li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="tours">
-    <section class="section feature" id="tours" aria-labelledby="tours-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Туры и экскурсии</p>
-          <h2 id="tours-h">Экскурсии и поездки на острова.</h2>
-          <p>Экскурсии и поездки на острова вокруг Пхукета с местными гидами: от обзорных маршрутов по острову до дня в море. Напишите даты и что вам интересно — предложим подходящие варианты.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%9F%D1%85%D1%83%D0%BA%D0%B5%D1%82%D0%B5.">Спросить об экскурсии</a>
-            <a class="btn btn--ghost" href="/ru/services/tours/">Подробнее об услуге</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Поездки на острова и обзорные экскурсии</li>
-          <li>Местные гиды</li>
-          <li>Подбор под ваши даты и интересы</li>
-          <li>Бронирование через один контакт</li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="crypto-exchange">
-    <section class="section feature" id="crypto-exchange" aria-labelledby="crypto-exchange-h">
-      <div class="wrap feature-grid reveal">
-        <div>
-          <p class="eyebrow">Обмен криптовалют</p>
-          <h2 id="crypto-exchange-h">Обмен криптовалют на Пхукете.</h2>
-          <p>Мы занимаемся обменом криптовалют, включая <strong>USDT</strong>, <strong>Bitcoin (BTC)</strong> и <strong>Ethereum (ETH)</strong>.</p>
-          <p>Напишите актив и сумму — сообщим актуальный курс, наличие и условия.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/66942654121?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D1%8F%D1%82%D1%8C%20%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83.%20%D0%90%D0%BA%D1%82%D0%B8%D0%B2%20%D0%B8%20%D1%81%D1%83%D0%BC%D0%BC%D0%B0%3A%20">Спросить об обмене</a>
-            <a class="btn btn--ghost" href="/ru/services/crypto-exchange/">Подробнее об услуге</a>
-          </div>
-        </div>
-        <ul class="ticks">
-          <li>Обмен USDT</li>
-          <li>Обмен Bitcoin (BTC)</li>
-          <li>Обмен Ethereum (ETH)</li>
-          <li>Курс и условия подтверждаем под ваш запрос</li>
-          <li>Отвечаем на русском или английском</li>
-        </ul>
-      </div>
-    </section>
-    </template>
-
-    <template data-feature="visa-support">
     <section class="section feature" id="business-visa" aria-labelledby="visa-h">
       <div class="wrap feature-grid reveal">
         <div>
@@ -518,22 +404,6 @@
         </ul>
       </div>
     </section>
-    </template>
-
-    <script>
-    (function () {
-      var pool = Array.prototype.slice.call(document.querySelectorAll('template[data-feature]'));
-      var slots = document.querySelectorAll('[data-feature-slot]');
-      if (pool.length < 2 || slots.length !== 2 || !pool[0].content) return;
-      for (var i = 0; i < 2; i++) {
-        var j = i + Math.floor(Math.random() * (pool.length - i));
-        var picked = pool[j];
-        pool[j] = pool[i];
-        pool[i] = picked;
-        slots[i].parentNode.replaceChild(document.importNode(picked.content.querySelector('section'), true), slots[i]);
-      }
-    })();
-    </script>
 
     <section class="section" id="process" aria-labelledby="process-h">
       <div class="wrap">

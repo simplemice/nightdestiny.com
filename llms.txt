@@ -1,6 +1,6 @@
 # Nightdestiny
 
-> Nightdestiny (nightdestiny.com) is a company in Phuket, Thailand, with an office in Patong. It provides property sales and rentals, self-drive car rental, private yacht and boat charters, tours and excursions, currency exchange, Non-Immigrant B (Non-B) business visas for working in Thailand and help opening a company in Thailand. Enquiries are answered personally on WhatsApp in English or Russian. Office open daily 09:00–22:00.
+> Nightdestiny (nightdestiny.com) is a company in Phuket, Thailand, with an office in Patong. It provides property sales and rentals, self-drive car rental, private yacht and boat charters, tours and excursions, cryptocurrency exchange (USDT, Bitcoin, Ethereum), Non-Immigrant B (Non-B) business visas for working in Thailand and help opening a company in Thailand. Enquiries are answered personally on WhatsApp in English or Russian. Office open daily 09:00–22:00.
 
 Contact: WhatsApp / phone +66 94 265 4121, Telegram @simplemice, email info@nightdestiny.com (property: sales@nightdestiny.com). Office: Patong, Phuket, Thailand.
 
@@ -8,6 +8,10 @@ Contact: WhatsApp / phone +66 94 265 4121, Telegram @simplemice, email info@nigh
 
 - [Home](https://nightdestiny.com/): company overview, services, areas served, FAQ
 - [Services](https://nightdestiny.com/services/): all six services with what each includes, including the Non-B business visa and company setup
+- [Yacht and boat charter](https://nightdestiny.com/services/yacht-charter/)
+- [Tours and excursions](https://nightdestiny.com/services/tours/)
+- [Crypto exchange](https://nightdestiny.com/services/crypto-exchange/)
+- [Non-B business visa and company setup](https://nightdestiny.com/services/visa-support/)
 - [Real estate](https://nightdestiny.com/real-estate/): how Nightdestiny helps buyers, investors and tenants; links to the property platform
 - [About](https://nightdestiny.com/about/): who Nightdestiny is, how it works, company details
 - [Contact](https://nightdestiny.com/contact/): WhatsApp, phone, Telegram, email, office location and hours
@@ -17,7 +21,11 @@ Contact: WhatsApp / phone +66 94 265 4121, Telegram @simplemice, email info@nigh
 Every page is also available in Russian under /ru/ with the same content:
 
 - [Главная](https://nightdestiny.com/ru/): о компании, услуги, районы, вопросы и ответы
-- [Услуги](https://nightdestiny.com/ru/services/): недвижимость, аренда авто, яхт и лодок, экскурсии, обмен валюты, бизнес-виза Non-B и открытие компании
+- [Услуги](https://nightdestiny.com/ru/services/): недвижимость, аренда авто, яхт и лодок, экскурсии, обмен криптовалют, бизнес-виза Non-B и открытие компании
+- [Аренда яхт и лодок](https://nightdestiny.com/ru/services/yacht-charter/)
+- [Туры и экскурсии](https://nightdestiny.com/ru/services/tours/)
+- [Обмен криптовалют](https://nightdestiny.com/ru/services/crypto-exchange/)
+- [Бизнес-виза Non-B и открытие компании](https://nightdestiny.com/ru/services/visa-support/)
 - [Недвижимость](https://nightdestiny.com/ru/real-estate/): покупка, инвестиции и аренда; ссылки на русскую версию Estate Nightdestiny
 - [О компании](https://nightdestiny.com/ru/about/)
 - [Контакты](https://nightdestiny.com/ru/contact/)

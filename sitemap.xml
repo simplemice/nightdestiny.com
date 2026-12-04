@@ -2,98 +2,154 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nightdestiny.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/services/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/"/>
   </url>
   <url>
+    <loc>https://nightdestiny.com/services/yacht-charter/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/yacht-charter/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/yacht-charter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/yacht-charter/"/>
+  </url>
+  <url>
+    <loc>https://nightdestiny.com/services/tours/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/tours/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/tours/"/>
+  </url>
+  <url>
+    <loc>https://nightdestiny.com/services/crypto-exchange/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/crypto-exchange/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/crypto-exchange/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/crypto-exchange/"/>
+  </url>
+  <url>
+    <loc>https://nightdestiny.com/services/visa-support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/visa-support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/visa-support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/visa-support/"/>
+  </url>
+  <url>
     <loc>https://nightdestiny.com/real-estate/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/real-estate/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/real-estate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/real-estate/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/about/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/about/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/about/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/contact/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/contact/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/privacy/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/privacy/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/terms/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/terms/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/ru/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/ru/services/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/"/>
   </url>
   <url>
+    <loc>https://nightdestiny.com/ru/services/yacht-charter/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/yacht-charter/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/yacht-charter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/yacht-charter/"/>
+  </url>
+  <url>
+    <loc>https://nightdestiny.com/ru/services/tours/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/tours/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/tours/"/>
+  </url>
+  <url>
+    <loc>https://nightdestiny.com/ru/services/crypto-exchange/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/crypto-exchange/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/crypto-exchange/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/crypto-exchange/"/>
+  </url>
+  <url>
+    <loc>https://nightdestiny.com/ru/services/visa-support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/services/visa-support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/services/visa-support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/services/visa-support/"/>
+  </url>
+  <url>
     <loc>https://nightdestiny.com/ru/real-estate/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/real-estate/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/real-estate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/real-estate/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/ru/about/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/about/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/about/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/ru/contact/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/contact/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/ru/privacy/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/privacy/"/>
   </url>
   <url>
     <loc>https://nightdestiny.com/ru/terms/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nightdestiny.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nightdestiny.com/ru/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nightdestiny.com/terms/"/>

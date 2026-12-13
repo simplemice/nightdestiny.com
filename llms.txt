@@ -2,7 +2,7 @@
 
 > Nightdestiny (nightdestiny.com) is a company in Phuket, Thailand, with an office in Patong. It provides property sales and rentals, self-drive car rental, private yacht and boat charters, tours and excursions, cryptocurrency exchange (USDT, Bitcoin, Ethereum), Non-Immigrant B (Non-B) business visas for working in Thailand and help opening a company in Thailand. Enquiries are answered personally on WhatsApp in English or Russian. Office open daily 09:00–22:00.
 
-Contact: WhatsApp / phone +66 94 265 4121@simplemice, email info@nightdestiny.com (property: sales@nightdestiny.com). Office: Patong, Phuket, Thailand.
+Contact: WhatsApp / phone +66 94 265 4121, email info@nightdestiny.com (property: sales@nightdestiny.com). Office: Patong, Phuket, Thailand.
 
 ## Main pages
 
@@ -33,9 +33,10 @@ Every page is also available in Russian under /ru/ with the same content:
 ## Nightdestiny websites
 
 - [Estate Nightdestiny](https://estate.nightdestiny.com/): Nightdestiny's real estate platform for Phuket: property for sale, new development projects, rentals, area guides and buyer guides (English and Russian; Russian at https://estate.nightdestiny.com/ru/). Has its own llms.txt.
-- [Nightdestiny Car Rental](https://rent.nightdestiny.com/): Nightdestiny's car rental website: fleet, seasonal rates, deposits, rental terms and online booking requests (English and Russian; Russian at https://rent.nightdestiny.com/ru/).
+- [Nightdestiny Car Rental](https://rent.nightdestiny.com/): Nightdestiny's car rental website: fleet, seasonal rates, deposits, rental terms and online booking (cars are booked on this website only; English and Russian; Russian at https://rent.nightdestiny.com/ru/).
 
 ## Notes
 
 - Prices for property, cars, charters and tours are confirmed individually for each request; this site does not publish fixed prices.
+- Car rental is booked only on the car rental website (https://rent.nightdestiny.com/); WhatsApp is not used to book cars.
 - Official profiles: Instagram https://www.instagram.com/simplemice_ , YouTube https://www.youtube.com/@simplemice , X https://x.com/4921780a5b7649

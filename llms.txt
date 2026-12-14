@@ -31,6 +31,7 @@ Every page is also available in Russian under /ru/ with the same content:
 ## Nightdestiny websites
 
 - [Estate Nightdestiny](https://estate.nightdestiny.com/): Nightdestiny's real estate platform for Phuket: property for sale, new development projects, rentals, area guides and buyer guides (English and Russian; Russian at https://estate.nightdestiny.com/ru/). Has its own llms.txt.
+- [Nightdestiny Tours and Yachts](https://tour.nightdestiny.com/): Nightdestiny's website for tours and excursions (https://tour.nightdestiny.com/tours/) and private yacht and boat charters (https://tour.nightdestiny.com/yachts/).
 - [Nightdestiny Car Rental](https://rent.nightdestiny.com/): Nightdestiny's car rental website: fleet, seasonal rates, deposits, rental terms and online booking (cars are booked on this website only; English and Russian; Russian at https://rent.nightdestiny.com/ru/).
 
 ## Notes

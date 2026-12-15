@@ -129,6 +129,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Sections */
 .section { padding: var(--space-5) 0; border-top: 1px solid var(--line); }
 .hero + .section { border-top: 0; }
+/* Home page: tighter vertical rhythm */
+.hero { min-height: 0; padding: 7rem 0 var(--space-4); }
+.hero ~ .section { padding: var(--space-4) 0; }
+.hero ~ .section .section-head { margin-bottom: var(--space-3); }
 .section-head { display: grid; gap: var(--space-1); margin-bottom: var(--space-4); max-width: 44rem; }
 .section-head h2 { font-size: var(--step-2); }
 .section-head p { color: var(--muted); }
